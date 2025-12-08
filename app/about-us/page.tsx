@@ -42,7 +42,9 @@ function AboutUs() {
               "radial-gradient(circle, #d1d5db 1px, transparent 1px)",
             backgroundSize: "24px 24px",
           }}
-        ></div>
+        >
+          <span></span>
+        </div>
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16 lg:mb-20 ">
