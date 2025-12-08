@@ -87,7 +87,7 @@ export default function Home() {
                 We are a global consulting and investment agency focused on
                 shaping future-defining businesses. Our team of strategists,
                 analysts, and investors blends market expertise with actionable
-                insights, guiding clients from ambition to success.
+                insights, guiding clients from ambition to success
               </p>
 
               <div className="flex items-center gap-3 ">
