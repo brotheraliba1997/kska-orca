@@ -1,15 +1,16 @@
 import React from "react";
-import banner from "@/assets/contact-banner.jpg";
+import banner from "@/assets/about-banner.png";
 import Image from "next/image";
+import Values from "../components/values";
 import SectionBadge from "../components/sectionBadge";
 
-function ContactUs() {
+function AboutUs() {
   return (
     <div className="min-h-screen bg-white">
       {/* Banner Section */}
       <section className="relative h-[400px] lg:h-[500px] bg-[#0E2746]  overflow-hidden">
         {/* Background Image with Blur */}
-        <div className="absolute inset-0  opacity-5    ">
+        <div className="absolute inset-0  opacity-15    ">
           <Image
             src={banner}
             alt="Contact Us Banner"
@@ -19,143 +20,103 @@ function ContactUs() {
           />
         </div>
 
-        {/* Dark Blue Overlay */}
-        {/* <div className="absolute inset-0 bg-[#032246] bg-opacity-80"></div> */}
-
-        {/* Content */}
         <div className="relative z-10 h-full flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8">
           <div className="text-center mt-28">
             <p className="text-white text-sm lg:text-base mb-2 font-medium opacity-90">
-              CONTACT US
+              / about us
             </p>
             <h1 className="text-4xl lg:text-6xl xl:text-[64px]  text-white leading-tight">
-              Contact Us
+              Who We Are
             </h1>
           </div>
         </div>
       </section>
 
-      {/* Contact Form Section */}
-
-      {/* Subtle Background Pattern */}
-
-      <div className=" py-20 lg:py-32 container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 bg-[#F3F3F3]">
-        {/* Header Section */}
-        <div className="flex flex-col items-center mb-0">
-          <SectionBadge title="Contact us" />
-          <h2 className="text-4xl lg:text-5xl xl:text-[48px] text-[#032246] font-medium  text-center">
-            Send us message!
-          </h2>
+      {/* Our Promise Section */}
+      <section className="py-20 lg:py-16 bg-white relative">
+        {/* Subtle Dotted Pattern */}
+        <div
+          className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle, #d1d5db 1px, transparent 1px)",
+            backgroundSize: "24px 24px",
+          }}
+        >
+          <span></span>
         </div>
 
-        {/* Form Container */}
-        <div className="max-w-4xl mx-auto">
-          <div className="p-8 lg:p-12">
-            <form className="space-y-6">
-              {/* Full Name & Last Name Row */}
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <input
-                    type="text"
-                    placeholder="Full Name"
-                    className="w-full px-4 py-3 border shadow-sm bg-white border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                  />
-                </div>
-                <div>
-                  <input
-                    type="text"
-                    placeholder="Last name"
-                    className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                  />
-                </div>
-              </div>
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center mb-16 lg:mb-20 ">
+            <SectionBadge title="Our Promise" />
 
-              {/* Email Address */}
-              <div>
-                <input
-                  type="email"
-                  placeholder="Email Address"
-                  className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                />
-              </div>
+            <div className="relative  ">
+              <h2 className="text-[22px]  lg:text-[60px] text-[#0E2746] mb-4 lg:leading-[80px] leading-[30px] relative z-10">
+                Trusted capital and proven partnerships <br /> fueling
+                sustainable growth through <br /> experience, insight & impact.
+              </h2>
 
-              {/* Country Code & Phone Number Row */}
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="relative">
-                  <select className="w-full px-4 py-3 border border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 appearance-none bg-white">
-                    <option value="">Country code</option>
-                    <option value="+1">+1 (USA)</option>
-                    <option value="+91">+91 (India)</option>
-                    <option value="+44">+44 (UK)</option>
-                    <option value="+61">+61 (Australia)</option>
-                  </select>
-                  <div className="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none">
-                    <svg
-                      className="w-5 h-5 text-gray-400"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M19 9l-7 7-7-7"
-                      />
-                    </svg>
-                  </div>
-                </div>
-                <div>
-                  <input
-                    type="tel"
-                    placeholder="Phone Number"
-                    className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                  />
-                </div>
-              </div>
+              <div className="bg-gradient-to-b from-transparent to-[#ffffff] via-transparent absolute top-0 left-0 w-full h-full z-10"></div>
+            </div>
+          </div>
 
-              {/* Company Name & Your Designation Row */}
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <input
-                    type="text"
-                    placeholder="Company Name"
-                    className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                  />
-                </div>
-                <div>
-                  <input
-                    type="text"
-                    placeholder="Your Designation"
-                    className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400"
-                  />
-                </div>
-              </div>
+          <div className="grid lg:grid-cols-2 gap-4 bg-white items-stretch">
+            <div className="bg-[#F9F9F9] p-8 lg:p-12 xl:p-16 h-full flex flex-col">
+              <SectionBadge title="Our Mission" />
 
-              {/* How Can We Help Textarea */}
-              <div>
-                <textarea
-                  placeholder="How Can We Help?"
-                  rows={6}
-                  className="w-full px-4 py-3 border bg-white shadow-sm border-gray-300  focus:outline-none focus:ring-2 focus:ring-[#032246] focus:border-transparent text-gray-700 placeholder-gray-400 resize-none"
-                ></textarea>
+              <div className="space-y-4 text-gray-700 text-[20px] lg:text-[24px] leading-relaxed">
+                <p>
+                  Our mission is to identify, acquire, and manage high-potential
+                  businesses that deliver consistent growth and profitability.
+                </p>
+                <p>
+                  We aim to empower our subsidiaries and partners through
+                  strategic guidance, operational excellence, and financial
+                  discipline—driving innovation and prosperity for all
+                  stakeholders.
+                </p>
               </div>
+            </div>
 
-              {/* Submit Button */}
-              <div className="pt-4">
-                <button
-                  type="submit"
-                  className="w-full bg-[#032246] hover:bg-[#021a33] shadow-sm text-white  py-4 px-8  transition-colors text-lg"
-                >
-                  Submit Your Form
-                </button>
+            <div className="bg-[#FCF7F1] p-8 lg:p-12 xl:p-16 h-full flex flex-col">
+              <SectionBadge title="Our Vision" />
+
+              <div className="text-gray-700 text-[20px] lg:text-[24px] leading-relaxed">
+                <p>
+                  To be a leading investment holding company recognized for
+                  creating long-term sustainable value through strategic
+                  partnerships, diversified investments, and responsible
+                  stewardship of assets across global markets.
+                </p>
               </div>
-            </form>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
+
+      {/* Why Choose Us Section */}
+      <section className="py-20 lg:py-16 bg-[#273D58] relative border-l-2 border-r-2 border-[#032246]">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center  mx-auto">
+            <SectionBadge title="Why Choose Us" />
+
+            <h2 className="text-2xl  xl:text-[60px] text-white  mb-6 leading-tight">
+              Our expertise and experience
+            </h2>
+
+            <p className="text-white text-[20px] lg:text-[24px] leading-relaxed">
+              We are a global consulting and investment agency dedicated to
+              shaping future-defining businesses. Our <br /> team combines
+              market expertise with actionable insights to guide clients from
+              ambition to success.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <Values />
     </div>
   );
 }
 
-export default ContactUs;
+export default AboutUs;
