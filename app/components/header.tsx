@@ -7,24 +7,16 @@ function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between ">
+        <div className="flex items-center relative">
           <div className="flex items-center gap-3">
             <div className="py-2 rounded-full  from-blue-900 to-blue-700 flex items-center justify-center">
-             <div className="relative w-[120px] h-[80px] lg:w-[140px] lg:h-[80px]">
-             <Image
-                src={logo}
-                alt="KSKA"
-                className=" object-cover"
-                fill
-              />
-
-             </div>
-             
-              
+              <div className="relative w-[120px] h-[80px] lg:w-[140px] lg:h-[80px]">
+                <Image src={logo} alt="KSKA" className=" object-cover" fill />
+              </div>
             </div>
           </div>
 
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
             <Link
               href="/"
               className="text-gray-700 hover:text-blue-900 font-medium transition-colors"
@@ -44,7 +36,6 @@ function Header() {
               Services
             </Link>
 
-            
             <Link
               href="/indestries"
               className="text-gray-700 hover:text-blue-900 font-medium transition-colors"
@@ -60,11 +51,11 @@ function Header() {
             </Link>
           </nav>
 
-          <button className="hidden md:block bg-[#032246E8] text-white px-12 py-4   font-medium transition-colors">
+          {/* <button className="hidden md:block bg-[#032246E8] text-white px-12 py-4   font-medium transition-colors">
             Get Started
-          </button>
+          </button> */}
 
-          <button className="md:hidden text-gray-900">
+          <button className="md:hidden text-gray-900 ml-auto">
             <svg
               className="w-6 h-6"
               fill="none"

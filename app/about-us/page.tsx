@@ -58,14 +58,10 @@ function AboutUs() {
             </div>
           </div>
 
-         
-          <div className="grid lg:grid-cols-2 gap-4 bg-white">
-           
-            <div className="bg-[#F9F9F9] p-8 lg:p-12 xl:p-16">
-        
+          <div className="grid lg:grid-cols-2 gap-4 bg-white items-stretch">
+            <div className="bg-[#F9F9F9] p-8 lg:p-12 xl:p-16 h-full flex flex-col">
               <SectionBadge title="Our Mission" />
 
-             
               <div className="space-y-4 text-gray-700 text-[20px] lg:text-[24px] leading-relaxed">
                 <p>
                   Our mission is to identify, acquire, and manage high-potential
@@ -80,20 +76,15 @@ function AboutUs() {
               </div>
             </div>
 
-       
-            <div className="bg-[#FCF7F1] p-8 lg:p-12 xl:p-16 mt-12">
-          
-
+            <div className="bg-[#FCF7F1] p-8 lg:p-12 xl:p-16 h-full flex flex-col">
               <SectionBadge title="Our Vision" />
 
-           
               <div className="text-gray-700 text-[20px] lg:text-[24px] leading-relaxed">
                 <p>
-                  To be a leading investment holding company <br /> recognized
-                  for creating long-term sustainable <br /> value through
-                  strategic partnerships, <br /> diversified investments, and
-                  responsible <br /> stewardship of assets across global
-                  markets.
+                  To be a leading investment holding company recognized for
+                  creating long-term sustainable value through strategic
+                  partnerships, diversified investments, and responsible
+                  stewardship of assets across global markets.
                 </p>
               </div>
             </div>
@@ -105,15 +96,12 @@ function AboutUs() {
       <section className="py-20 lg:py-16 bg-[#273D58] relative border-l-2 border-r-2 border-[#032246]">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center  mx-auto">
-       
-          
             <SectionBadge title="Why Choose Us" />
-        
+
             <h2 className="text-2xl  xl:text-[60px] text-white  mb-6 leading-tight">
               Our expertise and experience
             </h2>
 
-           
             <p className="text-white text-[20px] lg:text-[24px] leading-relaxed">
               We are a global consulting and investment agency dedicated to
               shaping future-defining businesses. Our <br /> team combines

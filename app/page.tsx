@@ -131,8 +131,8 @@ export default function Home() {
       </section>
 
       <section className="py-20 px-5 relative  bg-[#0E2747]">
-        <div className="grid lg:grid-cols-2 gap-4">
-          <div className="bg-white p-8 lg:p-12 xl:p-16">
+        <div className="grid lg:grid-cols-2 gap-4 items-stretch">
+          <div className="bg-white p-8 lg:p-12 xl:p-16 h-full flex flex-col">
             <div className="mb-6">
               <span className="text-[16px] inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#E8BF96] text-gray-700 text-sm font-medium">
                 <span className="w-2 h-2 rounded-full bg-[#E8BF96]"></span>
@@ -154,7 +154,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="bg-[#384960] p-8 lg:p-12 xl:p-16 relative mt-8">
+          <div className="bg-[#384960] p-8 lg:p-12 xl:p-16 relative h-full flex flex-col">
             <div className="mb-6">
               <span className="text-[16px] inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-gray-200 text-gray-800 text-sm font-medium">
                 <span className="w-2 h-2 rounded-full bg-[#032246]"></span>

@@ -1,4 +1,3 @@
-
 import container from "@/assets/Vector.png";
 import container2 from "@/assets/ChartBar.png";
 
@@ -6,10 +5,9 @@ import container3 from "@/assets/BezierCurve.png";
 import container4 from "@/assets/SealCheck.png";
 import container5 from "@/assets/BoundingBox.png";
 
-
 // Blog Posts Array
 export const blogPosts = [
-  {     
+  {
     image: container,
     title: "Integrity",
     discribtion:
@@ -41,21 +39,17 @@ export const blogPosts = [
       "We believe in building enduring relationships based on trust, collaboration, and shared success.",
   },
 
-
   {
     image: "",
     title: "",
     discribtion:
-      "An award-winning venture capital and investment firm in Los Angeles set up in 2015.",
+      "An award-winning venture capital and investment firm  set up in 2015.",
   },
 
-
-//   {
-//     image: container,
-//     title: "Book a Consultation",
-//     discribtion:
-//       "We believe in building enduring relationships based on trust, collaboration, and shared success.",
-//   },
+  //   {
+  //     image: container,
+  //     title: "Book a Consultation",
+  //     discribtion:
+  //       "We believe in building enduring relationships based on trust, collaboration, and shared success.",
+  //   },
 ];
-
-

@@ -12,7 +12,7 @@ const interTight = Inter_Tight({
 export const metadata: Metadata = {
   title: "KSKA - Building Tomorrow's Growth, Today",
   description:
-    "An award-winning venture capital and investment firm in Los Angeles set up in 2015.",
+    "An award-winning venture capital and investment firm  set up in 2015.",
 };
 
 export default function RootLayout({
