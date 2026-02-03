@@ -30,11 +30,11 @@ function Values() {
                     src={items.image}
                     alt={items.title || "Insight"}
                     fill
-                    className="object-contain"
+                    className="object-contain h-[30%]"
                   />
                 </div>
               )}
-              <div>
+              <div className="h-[70%]">
                 {items?.title && (
                   <h3 className="text-[40px] font-semibold text-[#032246] mb-3">
                     {items.title}{" "}

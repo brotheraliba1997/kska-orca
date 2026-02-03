@@ -56,7 +56,6 @@ function AboutUs() {
                 sustainable growth through <br /> experience, insight & impact.
               </h2>
 
-              <div className="bg-gradient-to-b from-transparent to-[#ffffff] via-transparent absolute top-0 left-0 w-full h-full z-10"></div>
             </div>
           </div>
 

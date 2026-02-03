@@ -40,8 +40,8 @@ export const blogPosts = [
   },
 
   {
-    image: "",
-    title: "",
+    image: container4,
+    title: "Award Winning ",
     discribtion:
       "An award-winning venture capital and investment firm  set up in 2015.",
   },

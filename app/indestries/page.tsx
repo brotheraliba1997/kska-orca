@@ -85,7 +85,7 @@ function Industries() {
             </div>
 
             {/* Right Content Block */}
-            <div className="bg-[#FCF7F1] p-8 lg:p-12 xl:p-16 relative mt-8">
+            <div className="bg-[#FCF7F1] p-8 lg:p-12 xl:p-16 relative ">
               {/* Subtle Dotted Pattern */}
               <div
                 className="absolute inset-0 opacity-30"
@@ -142,8 +142,8 @@ function Industries() {
 
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white px-4 py-8  shadow-md lg:col-span-1 col-span-3 flex flex-col gap-16 ">
-                <div className="mb-6">
-                  <div className="w-[55px] h-[55px] relative">
+                <div className="mb-6 h-[1%]">
+                  <div className="w-[55px] h-[55px] relative ">
                     <Image
                       src={checked}
                       alt="checked"
@@ -153,7 +153,7 @@ function Industries() {
                   </div>
                 </div>
 
-                <div className="flex flex-col gap-4">
+                <div className="flex flex-col gap-4 h-[70%]">
                   <h3 className="text-2xl lg:text-[40px] font-medium text-[#0E2746] mb-4">
                     Next-Gen Security
                   </h3>
@@ -178,7 +178,7 @@ function Industries() {
               <div className="grid md:grid-cols-2 gap-8 lg:col-span-2 col-span-3">
                 <div className="bg-white px-4 py-8  shadow-md flex flex-col justify-between">
                   <div className="mb-6 lg:h-[40px] h-[60px]">
-                    <div className="w-[55px] h-[55px] relative">
+                    <div className="w-[55px] h-[55px] relative h-[30%]">
                       <Image
                         src={mdl2_shape}
                         alt="mdl2_shape"
@@ -188,12 +188,12 @@ function Industries() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col ">
-                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4">
+                  <div className="flex flex-col gap-8 h-[70%] ">
+                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4 h-[30%]">
                       Frictionless Experience
                     </h3>
 
-                    <p className="text-[#464E57] text-[20px] leading-relaxed">
+                    <p className="text-[#464E57] text-[20px] leading-relaxed h-[70%]">
                       Human-centered interfaces that make financial and digital
                       interactions simple, smooth, and effortless.
                     </p>
@@ -202,7 +202,7 @@ function Industries() {
 
                 <div className="bg-white px-4 py-8  shadow-md flex flex-col justify-between">
                 <div className="mb-6 lg:h-[40px] h-[60px]">
-                    <div className="w-[55px] h-[55px] relative">
+                    <div className="w-[55px] h-[55px] relative h-[30%]">
                       <Image
                         src={ChartBar}
                         alt="ChartBar"
@@ -212,12 +212,12 @@ function Industries() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col ">
-                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4">
+                  <div className="flex flex-col gap-8 h-[70%] ">
+                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4 h-[30%]">
                       Built for Scale
                     </h3>
 
-                    <p className="text-gray-700 leading-relaxed text-[20px]">
+                    <p className="text-gray-700 leading-relaxed text-[20px] h-[70%]">
                       High-performance systems engineered for rapid growth –
                       from emerging startups to global enterprises.
                     </p>
@@ -226,7 +226,7 @@ function Industries() {
 
                 <div className="bg-white p-8 shadow-md flex flex-col justify-between">
                 <div className="mb-6 lg:h-[40px] h-[60px]">
-                    <div className="w-[55px] h-[55px] relative">
+                    <div className="w-[55px] h-[55px] relative h-[30%]">
                       <Image
                         src={material}
                         alt="material"
@@ -235,12 +235,12 @@ function Industries() {
                       />
                     </div>
                   </div>
-                  <div className="flex flex-col ">
-                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4">
+                  <div className="flex flex-col gap-8 h-[70%]">
+                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4 h-[30%]">
                       Innovation-Driven
                     </h3>
 
-                    <p className="text-gray-700 leading-relaxed text-[20px]">
+                    <p className="text-gray-700 leading-relaxed text-[20px] h-[70%]">
                       Technology that evolves with you. We adopt
                       forward-thinking solutions to keep you ahead of the
                       market.
@@ -252,7 +252,7 @@ function Industries() {
                 <div className="bg-white p-8  shadow-md flex flex-col justify-between">
                   {/* Icon */}
                   <div className="mb-6 lg:h-[40px] h-[60px]">
-                    <div className="w-[55px] h-[55px] relative">
+                    <div className="w-[55px] h-[55px] relative h-[30%]">
                       <Image
                         src={fluent_data}
                         alt="fluent_data"
@@ -262,13 +262,13 @@ function Industries() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col ">
-                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4">
+                  <div className="flex flex-col  gap-8 h-[70%]">
+                    <h3 className="text-2xl lg:text-[40px]  text-[#0E2746] mb-4 h-[30%]">
                       Data-Based Decisions
                     </h3>
 
                     {/* Description */}
-                    <p className="text-gray-700 leading-relaxed text-[20px]">
+                    <p className="text-gray-700 leading-relaxed text-[20px] h-[70%]">
                       We leverage real-time analytics and intelligent insights
                       to guide smarter strategies, optimize performance, and
                       unlock new opportunities.
