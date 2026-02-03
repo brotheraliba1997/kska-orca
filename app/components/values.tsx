@@ -19,12 +19,12 @@ function Values() {
         </h2>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {blogPosts?.map((items, index) => (
+          {blogPosts?.map((items:any, index:number) => (
             <div
               className="bg-[#F9F9F9] p-8  hover:shadow-lg transition-shadow flex flex-col justify-end gap-20"
               key={index}
             >
-              {items?.image && items.image !== "" && (
+              {items?.image && items?.image !== "" && (
                 <div className="relative h-[48px] w-[48px]">
                   <Image
                     src={items.image}

@@ -1,8 +1,6 @@
 import Image from "next/image";
 
-import container from "@/assets/Container.png";
-import containertwo from "@/assets/Container (1).png";
-import containerthree from "@/assets/Container (2).png";
+
 
 import banner from "@/assets/banner.png";
 import freame1 from "@/assets/Frame 31.png";
