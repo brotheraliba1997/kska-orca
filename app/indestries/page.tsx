@@ -126,11 +126,11 @@ function Industries() {
             <div className="text-center mb-16 lg:mb-20">
               <SectionBadge title="Fintech" />
 
-              <h2 className="text-4xl lg:text-5xl xl:text-[60px] text-white  mb-6 leading-tight">
+              <h2 className="text-4xl lg:text-4xl xl:text-[60px] text-white  mb-6 leading-tight">
                 Reinventing Finance for the Digital Era
               </h2>
 
-              <p className="text-white text-lg lg:text-[24px]  leading-relaxed">
+              <p className="text-white text-lg lg:text-[22px]  leading-relaxed">
                 We bring together cutting-edge technology and financial
                 expertise to deliver secure, seamless, and scalable solutions
                 for businesses and individuals. Whether you’re upgrading your

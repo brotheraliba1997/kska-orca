@@ -53,8 +53,65 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* About Us Section */}
+      <section
+        id="about"
+        className="py-20 lg:py-32 bg-white relative border-l-2 border-r-2 border-[#032246]"
+      >
+        <div
+          className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle, #d1d5db 1px, transparent 1px)",
+            backgroundSize: "24px 24px",
+          }}
+        ></div>
 
-     
+        <div className="container-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-2 grid-cols-1 gap-4">
+            <div className="mb-6">
+              <span className="text-[16px] inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#E8BF96] text-gray-700 text-sm font-medium">
+                <span className="w-2 h-2 rounded-full bg-[#E8BF96]"></span>
+                Who we are
+              </span>
+            </div>
+
+            <div className="space-y-12">
+              <h2 className="text-4xl lg:text-5xl xl:text-[51px]  text-[#384960]  lg:leading-[60px] leading-[40px]">
+                Trusted capital and proven partnerships fueling sustainable
+                growth through experience, insight, and impact.
+              </h2>
+
+              <p className="text-lg lg:text-2xl text-gray-700  leading-relaxed max-w-3xl">
+                We are a global consulting and investment agency focused on
+                shaping future-defining businesses. Our team of strategists,
+                analysts, and investors blends market expertise with actionable
+                insights, guiding clients from ambition to success
+              </p>
+
+              <div className="flex items-center gap-3 ">
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section className=" bg-white relative border-l-2 border-r-2 border-[#032246]">
+          <div
+            className="absolute inset-0 opacity-30"
+            style={{
+              backgroundImage:
+                "radial-gradient(circle, #d1d5db 1px, transparent 1px)",
+              backgroundSize: "24px 24px",
+            }}
+          ></div>
+
+          <div className="container mx-auto   lg:px-8 relative z-10">
+            <div className="lg:px-16 px-4"></div>
+          </div>
+        </section>
+      </section>
+
       <section className="py-20 px-5 relative  bg-[#0E2747]">
         <div className="grid lg:grid-cols-2 gap-4 items-stretch">
           <div className="bg-white p-8 lg:p-12 xl:p-16 h-full flex flex-col">
@@ -90,10 +147,7 @@ export default function Home() {
             <div className="space-y-16">
               <p className="text-2xl lg:text-3xl  leading-tight text-white">
                 To be a leading investment holding company recognized for
-                creating long-term sustainable value 
-              </p>
-              <p className="text-2xl lg:text-3xl  leading-relaxed text-white">
-
+                creating long-term sustainable value
                 through strategic
                 partnerships, diversified investments, and responsible
                 stewardship of assets across global markets.
@@ -118,9 +172,9 @@ export default function Home() {
             </span>
           </div>
 
-          <h2 className="text-xl lg:text-4xl font-bold   text-gray-900 text-center mb-20   leading-tight">
-            Strategic wealth solutions: elevate
-            <br />
+          <h2 className="text-3xl lg:text-5xl  text-[#032246] text-center mb-16  leading-tight">
+            Strategic wealth solutions:   <br /> Elevate
+          
             investments with our expert guidance.
           </h2>
 
@@ -148,7 +202,7 @@ export default function Home() {
                 </div>
 
                 <div className=" p-4 lg:p-12 flex flex-col justify-center col-span-2">
-                  <h3 className="text-3xl lg:text-[60px]  text-gray-900 mb-4 font-bold">
+                  <h3 className="text-3xl lg:text-4xl  text-gray-900 mb-2 font-bold">
                     Investment Division
                   </h3>
                   <p className="text-xl text-gray-700 mb-8">
@@ -196,7 +250,7 @@ export default function Home() {
           </span>
         </div>
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl lg:text-[60px]  text-[#032246] text-center mb-16">
+          <h2 className="text-3xl lg:text-5xl  text-[#032246] text-center mb-16">
             Shaping the future, <br /> sector by sector.
           </h2>
 
@@ -259,30 +313,30 @@ export default function Home() {
           <div className="grid lg:grid-cols-4 grid-cols-1 gap-1  ">
             <div className="bg-[#F9F9F9]  p-2 lg:px-8 lg:py-16 shadow-lg lg:col-span-4   mt-8 w-full">
               <p className="text-[#032246] leading-relaxed mb-6 text-[24px]">
-                <i>
+               
                   At KSKA Investments, our foundation is built on vision, trust, and an
                   unwavering commitment to excellence. We believe that true
                   success lies not only in financial performance but also in the
                   positive impact we create for our communities, partners, and
                   future generations.
-                </i>
+
               </p>
 
               <p className="text-[#032246] leading-relaxed mb-6 text-[24px]">
-                <i>
+              
                   Over the years, we have expanded our investment horizons
                   across diverse sectors, guided by a clear strategy and a
                   forward-thinking mindset. As global markets evolve, our focus
                   remains steadfast: to grow responsibly, innovate continuously,
                   and deliver enduring value.
-                </i>
+              
               </p>
 
               <p className="text-[#032246] leading-relaxed mb-6 text-[24px] ">
-                <i>
+              
                   Together, we will continue to transform opportunities into
                   achievements and challenges into milestones.
-                </i>
+            
               </p>
             </div>
           </div>
